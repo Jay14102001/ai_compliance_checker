@@ -7,7 +7,7 @@
 
 import axios from "axios";
 
-const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:8000";
+const API_BASE = process.env.REACT_APP_API_URL || "https://ai-compliance-checker-6jzq.onrender.com/";
 
 const api = axios.create({
   baseURL: `${API_BASE}/api`,
