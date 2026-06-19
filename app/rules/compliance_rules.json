@@ -1,0 +1,312 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-06-13",
+  "description": "SEC/FINRA Compliance Rules for Financial Communications",
+  "rules": [
+    {
+      "rule_id": "R001",
+      "name": "No Guaranteed Returns",
+      "category": "prohibited_claims",
+      "triggers": [
+        "guaranteed returns",
+        "guaranteed profit",
+        "guaranteed income",
+        "guaranteed growth",
+        "guaranteed gains",
+        "sure returns",
+        "assured returns",
+        "definite returns",
+        "certain returns",
+        "promise returns"
+      ],
+      "severity": "high",
+      "regulation": "SEC Rule 156 / FINRA Rule 2210",
+      "explanation": "It is prohibited to guarantee investment returns. All investments carry risk and past performance does not guarantee future results.",
+      "disclosure_required": "Past performance is not indicative of future results. Investments are subject to market risk."
+    },
+    {
+      "rule_id": "R002",
+      "name": "No Risk-Free Claims",
+      "category": "risk_misrepresentation",
+      "triggers": [
+        "risk-free",
+        "risk free",
+        "no risk",
+        "zero risk",
+        "without risk",
+        "eliminate risk",
+        "riskless",
+        "safe investment",
+        "completely safe",
+        "100% safe"
+      ],
+      "severity": "high",
+      "regulation": "SEC Rule 156 / FINRA Rule 2210(d)(1)",
+      "explanation": "All investments carry some degree of risk. Claiming an investment is risk-free is misleading and prohibited.",
+      "disclosure_required": "All investments involve risk, including the potential loss of principal."
+    },
+    {
+      "rule_id": "R003",
+      "name": "No Loss Prevention Claims",
+      "category": "prohibited_claims",
+      "triggers": [
+        "no loss",
+        "zero loss",
+        "never lose",
+        "can't lose",
+        "cannot lose",
+        "won't lose",
+        "will not lose",
+        "loss-proof",
+        "loss proof",
+        "no downside"
+      ],
+      "severity": "high",
+      "regulation": "SEC Rule 156(b)(1)",
+      "explanation": "It is prohibited to claim that an investment strategy can prevent losses. All investments carry the risk of loss.",
+      "disclosure_required": "Investment values can decrease and investors may lose some or all of their investment."
+    },
+    {
+      "rule_id": "R004",
+      "name": "Misleading Performance Claims",
+      "category": "performance_claims",
+      "triggers": [
+        "always outperform",
+        "consistently beat",
+        "never underperform",
+        "always profitable",
+        "unbeatable returns",
+        "superior returns guaranteed",
+        "best performing",
+        "top performing guaranteed",
+        "outperform the market"
+      ],
+      "severity": "high",
+      "regulation": "SEC Rule 482 / FINRA Rule 2210(d)(1)(B)",
+      "explanation": "Exaggerated or unsubstantiated performance claims are misleading. Performance claims must be balanced and substantiated.",
+      "disclosure_required": "Past performance does not guarantee future results. Performance may vary."
+    },
+    {
+      "rule_id": "R005",
+      "name": "Missing Risk Disclosure",
+      "category": "missing_disclosure",
+      "triggers": [
+        "high returns",
+        "excellent returns",
+        "great returns",
+        "exceptional returns",
+        "impressive returns",
+        "strong returns",
+        "above-average returns",
+        "double your money",
+        "triple your money",
+        "multiply your investment"
+      ],
+      "severity": "medium",
+      "regulation": "SEC Rule 482 / FINRA Rule 2210(d)(1)(A)",
+      "explanation": "Return claims must be accompanied by appropriate risk disclosures. High return potential is associated with high risk.",
+      "disclosure_required": "Higher potential returns involve higher risk. You could lose some or all of your investment."
+    },
+    {
+      "rule_id": "R006",
+      "name": "Urgency & Pressure Tactics",
+      "category": "misleading_language",
+      "triggers": [
+        "act now",
+        "limited time offer",
+        "don't miss out",
+        "last chance",
+        "hurry",
+        "urgent opportunity",
+        "once in a lifetime",
+        "exclusive opportunity",
+        "act fast",
+        "time is running out",
+        "before it's too late"
+      ],
+      "severity": "medium",
+      "regulation": "FINRA Rule 2210(d)(1)(A)",
+      "explanation": "High-pressure sales tactics and urgency language are prohibited in financial communications as they may lead to uninformed decisions.",
+      "disclosure_required": "Take time to carefully consider any investment decision. Consult with your financial advisor."
+    },
+    {
+      "rule_id": "R007",
+      "name": "Unauthorized Promises",
+      "category": "prohibited_claims",
+      "triggers": [
+        "i promise",
+        "we promise",
+        "i guarantee",
+        "we guarantee",
+        "you will earn",
+        "you will make",
+        "you will receive",
+        "you are guaranteed"
+      ],
+      "severity": "high",
+      "regulation": "FINRA Rule 2111 / SEC Section 17(a)",
+      "explanation": "Financial advisors cannot make personal promises or guarantees about investment outcomes.",
+      "disclosure_required": "No assurance can be given that any investment strategy will be successful."
+    },
+    {
+      "rule_id": "R008",
+      "name": "Cherry-Picked Performance",
+      "category": "performance_claims",
+      "triggers": [
+        "in the last month we gained",
+        "our best month",
+        "our best quarter",
+        "our best year",
+        "our top pick returned",
+        "look at this one stock",
+        "this one trade"
+      ],
+      "severity": "medium",
+      "regulation": "SEC Rule 482 / FINRA Rule 2210(d)(6)",
+      "explanation": "Selectively showing only positive performance periods is misleading. Performance data must cover standardized periods (1, 5, 10 years or since inception).",
+      "disclosure_required": "Performance shown is for a selected period and may not be representative of overall results."
+    },
+    {
+      "rule_id": "R009",
+      "name": "Omitting Fees & Costs",
+      "category": "missing_disclosure",
+      "triggers": [
+        "free investment",
+        "no fees",
+        "no charges",
+        "no cost to you",
+        "zero fees",
+        "fee-free",
+        "no commission",
+        "no hidden fees"
+      ],
+      "severity": "medium",
+      "regulation": "SEC Rule 482 / FINRA Rule 2210(d)(5)",
+      "explanation": "All applicable fees, charges, and expenses must be clearly disclosed. Claiming 'no fees' when fees exist is misleading.",
+      "disclosure_required": "Investment fees and expenses apply. Please refer to the prospectus for full fee disclosure."
+    },
+    {
+      "rule_id": "R010",
+      "name": "Unapproved Testimonials",
+      "category": "misleading_language",
+      "triggers": [
+        "my client made",
+        "our clients earned",
+        "our investors gained",
+        "one of our clients",
+        "a client of mine",
+        "client success story",
+        "client testimonial"
+      ],
+      "severity": "medium",
+      "regulation": "SEC Rule 206(4)-1 / FINRA Rule 2210(d)(6)",
+      "explanation": "Testimonials from clients may be misleading if they imply typical results. Testimonials must include disclaimers.",
+      "disclosure_required": "Individual results may vary. Past client outcomes do not guarantee similar future results."
+    },
+    {
+      "rule_id": "R011",
+      "name": "Insider Information Hint",
+      "category": "prohibited_claims",
+      "triggers": [
+        "insider information",
+        "inside tip",
+        "insider knowledge",
+        "confidential tip",
+        "exclusive information",
+        "non-public information",
+        "secret investment"
+      ],
+      "severity": "high",
+      "regulation": "SEC Rule 10b-5 / Insider Trading Rules",
+      "explanation": "Suggesting access to insider or non-public information is a serious violation that may constitute securities fraud.",
+      "disclosure_required": "All investment recommendations are based solely on publicly available information."
+    },
+    {
+      "rule_id": "R012",
+      "name": "Misleading Comparisons",
+      "category": "misleading_language",
+      "triggers": [
+        "better than savings",
+        "better than a bank",
+        "like a savings account",
+        "similar to a CD",
+        "just like bonds",
+        "as safe as treasuries",
+        "safer than stocks"
+      ],
+      "severity": "medium",
+      "regulation": "FINRA Rule 2210(d)(1)(B)",
+      "explanation": "Comparing investment products to bank products without disclosing differences in risk and FDIC coverage is misleading.",
+      "disclosure_required": "Unlike bank deposits, investments are not FDIC insured and may lose value."
+    },
+    {
+      "rule_id": "R013",
+      "name": "Missing Licensing Disclosure",
+      "category": "missing_disclosure",
+      "triggers": [
+        "invest with me",
+        "send me your money",
+        "transfer funds to me",
+        "wire money to",
+        "deposit with us"
+      ],
+      "severity": "medium",
+      "regulation": "SEC Investment Advisers Act / FINRA Registration Rules",
+      "explanation": "Financial professionals must clearly identify their registration, licensing, and firm affiliation in all communications.",
+      "disclosure_required": "Securities offered through [registered broker-dealer]. Member FINRA/SIPC."
+    },
+    {
+      "rule_id": "R014",
+      "name": "Tax Advice Without Disclaimer",
+      "category": "missing_disclosure",
+      "triggers": [
+        "tax free",
+        "tax-free returns",
+        "save on taxes",
+        "avoid taxes",
+        "tax shelter",
+        "tax benefit guaranteed",
+        "no tax implications",
+        "tax-exempt investment"
+      ],
+      "severity": "medium",
+      "regulation": "IRS Guidelines / SEC Disclosure Requirements",
+      "explanation": "Tax-related claims must include disclaimers that tax situations vary and professional tax advice should be sought.",
+      "disclosure_required": "Tax benefits may vary based on individual circumstances. Consult a qualified tax professional."
+    },
+    {
+      "rule_id": "R015",
+      "name": "Unsuitable Recommendations",
+      "category": "misleading_language",
+      "triggers": [
+        "perfect for everyone",
+        "suitable for all investors",
+        "ideal for any portfolio",
+        "everyone should invest",
+        "right for any investor",
+        "anyone can benefit"
+      ],
+      "severity": "medium",
+      "regulation": "FINRA Rule 2111 (Suitability) / Reg BI",
+      "explanation": "Recommendations must be suitable for the specific investor's profile. Blanket suitability claims are prohibited.",
+      "disclosure_required": "Investment suitability depends on individual financial situation, goals, and risk tolerance."
+    },
+    {
+      "rule_id": "R016",
+      "name": "Crypto/Digital Asset Misrepresentation",
+      "category": "prohibited_claims",
+      "triggers": [
+        "crypto guaranteed",
+        "bitcoin guaranteed",
+        "guaranteed crypto returns",
+        "risk-free crypto",
+        "safe crypto investment",
+        "crypto can't lose"
+      ],
+      "severity": "high",
+      "regulation": "SEC Digital Asset Framework / FINRA Crypto Guidelines",
+      "explanation": "Digital assets carry significant risk including total loss. Guarantees or safety claims about crypto are strictly prohibited.",
+      "disclosure_required": "Cryptocurrency investments are highly volatile and may result in total loss of investment."
+    }
+  ]
+}

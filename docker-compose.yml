@@ -1,0 +1,41 @@
+version: "3.8"
+
+services:
+  # --- Backend API ---
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - DATABASE_URL=postgresql://postgres:password@db:5432/compliance_db
+    depends_on:
+      - db
+    volumes:
+      - .:/app
+    command: python run.py
+
+  # --- PostgreSQL Database ---
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: compliance_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # --- React Frontend ---
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+
+volumes:
+  postgres_data:

@@ -1,0 +1,68 @@
+
+ai_compliance_checker/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py                    # FastAPI application entry point
+│   │
+│   ├── api/
+│   │   ├── __init__.py
+│   │   └── routes.py              # All API endpoints
+│   │
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── config.py              # Configuration & env variables
+│   │   └── database.py            # SQLAlchemy DB setup
+│   │
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── schemas.py             # Pydantic request/response models
+│   │   └── db_models.py           # SQLAlchemy ORM models
+│   │
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── nlp_engine.py          # NLP processing (spaCy + Transformers)
+│   │   ├── rule_engine.py         # Compliance rule validation
+│   │   ├── risk_scorer.py         # Risk scoring (0-100 + RAG)
+│   │   ├── llm_rewriter.py        # OpenAI GPT integration
+│   │   └── document_processor.py  # OCR & document parsing
+│   │
+│   ├── rules/
+│   │   └── compliance_rules.json  # 15+ SEC/FINRA compliance rules
+│   │
+│   └── utils/
+│       ├── __init__.py
+│       └── helpers.py             # Utility functions
+│
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── UploadPanel.jsx
+│   │   │   ├── AnalysisView.jsx
+│   │   │   ├── RiskScoreCard.jsx
+│   │   │   ├── RewritePanel.jsx
+│   │   │   └── AuditTrail.jsx
+│   │   ├── pages/
+│   │   │   └── Dashboard.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.jsx
+│   │   └── index.js
+│   ├── package.json
+│   └── README.md
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_nlp_engine.py
+│   ├── test_rule_engine.py
+│   ├── test_risk_scorer.py
+│   └── test_api.py
+│
+├── .env.example
+├── requirements.txt
+├── docker-compose.yml
+├── Dockerfile
+├── README.md
+└── run.py
