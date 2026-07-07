@@ -40,14 +40,25 @@ export default function Dashboard() {
 
   const handleRewrite = async (tone) => {
     if (!analysis?.violations?.length) return;
+
+    // Force clear the previous result to trigger re-render
+    setRewriteResult(null);
     setRewriteLoading(true);
+
     try {
       const response = await rewriteText(originalText, analysis.violations, tone);
-      setRewriteResult(response.data);
+
+      // Add timestamp to force React to detect state change
+      setRewriteResult({
+        ...response.data,
+        _timestamp: Date.now(),
+        _appliedTone: tone
+      });
     } catch (err) {
       setError(err.response?.data?.detail || "Rewrite failed.");
+    } finally {
+      setRewriteLoading(false);
     }
-    setRewriteLoading(false);
   };
 
   return (
